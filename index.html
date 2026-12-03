@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>HamzaAutoTrack</title>
+<meta name="application-name" content="HamzaAutoTrack">
+<meta name="apple-mobile-web-app-title" content="HamzaAutoTrack">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#052e1c">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#052e1c;--panel:#0b3f2a;--panel2:#115238;--line:#1f6b4a;--text:#f2fbf5;--muted:#a7d4b9;--lime:#4ade80;--teal:#5eead4;--red:#ff8f87;--amber:#ffc65c;--ink:#04210f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#e9f6ee;--panel:#fff;--panel2:#eef8f2;--line:#c2dfcd;--text:#0f2a1c;--muted:#51705f;--lime:#15803d;--teal:#0f766e;--red:#c23f3c;--amber:#a86a00;--ink:#fff;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#052e1c;--panel:#0b3f2a;--panel2:#115238;--line:#1f6b4a;--text:#f2fbf5;--muted:#a7d4b9;--lime:#4ade80;--teal:#5eead4;--red:#ff8f87;--amber:#ffc65c;--ink:#04210f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{-webkit-text-size-adjust:100%}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;min-height:100%}
+.wrap{max-width:520px;margin:0 auto;padding:0 14px 40px}
+.num{direction:ltr;unicode-bidi:plaintext;font-variant-numeric:tabular-nums}
+.top{padding:18px 0 14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;letter-spacing:.2px;margin-bottom:12px}
+.top small{color:var(--muted);font-size:.8rem}
+.odo{display:flex;align-items:baseline;gap:8px;margin-top:2px}
+.odo b{font-size:2.6rem;line-height:1;color:var(--lime);font-weight:700}
+.odo span{color:var(--muted)}
+.facts{display:flex;gap:18px;margin-top:10px;color:var(--muted);font-size:.8rem;flex-wrap:wrap}
+.facts b{color:var(--text);font-weight:600}
+nav{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+nav button{flex:1;border:0;background:none;color:var(--muted);padding:9px 2px;border-radius:9px;font:inherit;font-size:.86rem;cursor:pointer}
+nav button.on{background:var(--lime);color:var(--ink);font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.card h2{font-size:.9rem;margin:0 0 10px;color:var(--muted);font-weight:600}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row .m{flex:1;min-width:0}.row .m small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+input,select{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:7px 9px;font:inherit;font-size:16px;width:100px;direction:ltr;text-align:left}
+input[type=date]{width:136px}
+.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:7px 10px;font:inherit;font-size:.8rem;cursor:pointer;white-space:nowrap}
+.btn.main{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:700;width:100%;padding:12px;font-size:.95rem;margin-top:8px}
+.seg{display:flex;gap:3px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;color:var(--muted);padding:6px 9px;border-radius:7px;font:inherit;font-size:.82rem;cursor:pointer}
+.seg button.on{background:var(--lime);color:var(--ink);font-weight:600}
+.fare{text-align:center;padding:6px 0 2px}.fare b{font-size:2.4rem;color:var(--lime)}.fare small{display:block;color:var(--muted);font-size:.78rem}
+.pill{font-size:.7rem;border-radius:20px;padding:2px 8px;border:1px solid currentColor;margin-inline-start:6px;white-space:nowrap}
+.ok{color:var(--teal)}.warn{color:var(--amber)}.bad{color:var(--red)}.mut{color:var(--muted)}
+.bar{height:5px;border-radius:3px;background:var(--panel2);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:currentColor}
+.note{font-size:.76rem;color:var(--muted);line-height:1.7}
+.stat{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}.stat:last-child{border:0}
+.hide{display:none}
+html,body{max-width:100%;overflow-x:hidden;overscroll-behavior-x:none;touch-action:pan-y}
+.wrap{overflow-x:hidden}
+.card h2{display:flex;align-items:center;justify-content:space-between;cursor:pointer;user-select:none;-webkit-user-select:none}
+.card h2::after{content:'';flex:none;width:7px;height:7px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(-135deg) translate(-2px,-2px);transition:transform .2s}
+.card.closed h2{margin-bottom:0}
+.card.closed h2::after{transform:rotate(45deg)}
+.card.closed>*:not(h2){display:none}
+table{width:100%;border-collapse:collapse;font-size:.8rem}td,th{padding:6px 3px;text-align:center;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500}td:first-child,th:first-child{text-align:right}
+.prev{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:4px 12px;margin-top:8px}
+.prev .stat{padding:7px 0}
+input[type=checkbox]{width:20px;height:20px}
+.row .m small.auto{color:var(--teal)}
+.mini{padding:4px 7px;font-size:.75rem}
+.sec{margin:14px 0 2px;font-weight:600;font-size:.82rem;color:var(--muted)}
+tr[data-m]{cursor:pointer}tr.selr td{background:var(--panel2)}tfoot td{border-bottom:0;font-weight:600}
+textarea{width:100%;height:70px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px;font:16px monospace;direction:ltr}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <div class="brand"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect width="24" height="24" rx="6" fill="var(--lime)"/><path d="M5 17h4v-5h5V8" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="6" r="2.2" fill="var(--ink)"/></svg><span dir="ltr">HamzaAutoTrack</span></div>
+  <small>فيات فيورينو 2022</small>
+  <div class="odo"><b class="num" id="odoBig">0</b><span>كم</span></div>
+  <div class="facts">
+    <span>منذ الاستلام <b class="num" id="fSince">0</b> كم</span>
+    <span>بمعدل <b class="num" id="fAvg">0</b> كم/يوم</span>
+  </div>
+</div>
+<nav id="tabs"></nav>
+
+<section id="t0">
+  <div class="card">
+    <div class="fare"><small id="fareL">أجرة هذه الرحلة</small><b class="num" id="fare">0</b> ₺<small id="fareS"></small></div>
+    <div class="row"><div class="m">كيلومترات الرحلة</div><input type="number" id="km" inputmode="decimal" min="0" placeholder="0"></div>
+    <div class="row"><div class="m">الوقود</div><div class="seg" id="fuelSeg"></div></div>
+    <div class="row"><div class="m">سعر اللتر<small id="fuelHint"></small></div><input type="number" id="price" step="0.5" min="0"></div>
+    <button class="btn main" id="saveTrip">حفظ الرحلة</button>
+  </div>
+  <div class="card closed"><h2>تكلفة الكيلومتر</h2><div id="perKm"></div></div>
+</section>
+
+<section id="t1" class="hide">
+  <div class="card" data-open="1"><h2>تعبئة جديدة</h2>
+    <div class="row"><div class="m">التاريخ</div><input type="date" id="fDate"></div>
+    <div class="row"><div class="m">الوقود</div><div class="seg" id="fillSeg"></div></div>
+    <div class="row"><div class="m">قراءة العدّاد وقت التعبئة<small>تُملأ من العدّاد الحالي، عدّلها إذا اختلفت</small></div><input type="number" id="fOdo" inputmode="numeric" step="1" min="0"></div>
+    <div class="row"><div class="m">اللترات<small class="auto" id="mL"></small></div><input type="number" id="fL" inputmode="decimal" step="any" min="0" placeholder="0"></div>
+    <div class="row"><div class="m">سعر اللتر<small class="auto" id="mP"></small></div><input type="number" id="fP" inputmode="decimal" step="any" min="0"></div>
+    <div class="row"><div class="m">المبلغ المدفوع (₺)<small class="auto" id="mC"></small></div><input type="number" id="fC" inputmode="decimal" step="any" min="0" placeholder="0"></div>
+    <div class="row"><div class="m">تعبئة كاملة (لحد الفوهة)<small>لازم لحساب الاستهلاك بدقة. التعبئة الجزئية تُحسب مع التي بعدها.</small></div><input type="checkbox" id="fFull" checked></div>
+    <div class="note">أدخل أي حقلين من اللترات والسعر والمبلغ، والثالث يُحسب تلقائياً.</div>
+    <div class="prev" id="fillPrev"></div>
+    <button class="btn main" id="saveFill">حفظ التعبئة</button>
+    <div class="note" id="fillMsg" style="margin-top:6px"></div>
+  </div>
+  <div class="card" data-open="1"><h2>إحصائيات الوقود</h2><div id="fuelStats"></div><div class="note" id="fuelMsg" style="margin-top:6px"></div></div>
+  <div class="card closed"><h2>سجل التعبئات</h2><table><thead><tr><th>التاريخ</th><th>العدّاد</th><th>لتر</th><th>₺</th><th>ل/100</th><th></th></tr></thead><tbody id="fuelHist"></tbody></table></div>
+</section>
+
+<section id="t2" class="hide">
+  <div class="card"><h2>العدّاد</h2>
+    <div class="row"><div class="m">قراءة العدّاد الآن<small>تزيد تلقائياً مع كل رحلة. عدّلها إذا اختلفت عن عدّاد السيارة.</small></div><input type="number" id="odo" inputmode="numeric"></div>
+  </div>
+  <div class="card"><h2>تذكيرات الكيلومترات</h2><div id="remKm"></div></div>
+  <div class="card"><h2>مواعيد ثابتة</h2><div id="remDate"></div></div>
+</section>
+
+<section id="t3" class="hide">
+  <div class="card" data-open="1"><h2>اختيار الشهر</h2>
+    <div class="row"><button class="btn" id="mPrev">‹ السابق</button><select id="mSel" style="flex:1;width:auto;direction:rtl;text-align:center"></select><button class="btn" id="mNext">التالي ›</button></div>
+  </div>
+  <div class="card" data-open="1"><h2>تفاصيل الشهر</h2><div id="monthStats"></div></div>
+  <div class="card" data-open="1"><h2>مقارنة الأشهر</h2><table><thead><tr><th>الشهر</th><th>كم</th><th>رحلات</th><th>الأجور ₺</th><th>غاز / بنزين (كم)</th><th>تعبئات</th></tr></thead><tbody id="cmpBody"></tbody><tfoot id="cmpFoot"></tfoot></table><div class="note" style="margin-top:6px">اضغط على أي شهر لعرض تفاصيله ورحلاته. النسبة تحت الكيلومترات مقارنة بالشهر السابق.</div></div>
+  <div class="card" data-open="1"><h2>رحلات الشهر</h2><div class="note" id="tripsInfo"></div><div id="bulk" style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div><table><tbody id="trips"></tbody></table></div>
+  <div class="card"><h2>سجل الصيانة</h2><table><thead><tr><th>البند</th><th>التاريخ</th><th>الكم</th><th></th></tr></thead><tbody id="hist"></tbody></table><div id="histSum" class="note" style="margin-top:8px"></div></div>
+</section>
+
+<section id="t4" class="hide">
+  <div class="card"><h2>السيارة</h2><div id="gen"></div></div>
+  <div class="card closed"><h2>بنود الصيانة (التكلفة والفاصل)</h2><div class="note" style="margin-bottom:6px">الفاصل بالكم، والمدة بالأشهر (0 = بدون مدة).</div><div id="itemSet"></div>
+  <div class="sec">إضافة بند جديد (مثل ماء المساحات)</div>
+  <div class="row"><div class="m">الاسم</div><input type="text" id="ciName" placeholder="مثال: ماء المساحات" style="width:60%"></div>
+  <div class="row"><div class="m">التكلفة ₺</div><input type="number" id="ciCost" placeholder="0"></div>
+  <div class="row"><div class="m">الفاصل بالكم (0 = بدون)</div><input type="number" id="ciKm" placeholder="0"></div>
+  <div class="row"><div class="m">المدة بالأشهر (0 = بدون)</div><input type="number" id="ciMon" placeholder="0"></div>
+  <button class="btn main" id="ciAdd">إضافة البند</button><div id="ciMsg" class="note"></div></div>
+  <div class="card closed"><h2>نسخة احتياطية</h2>
+    <div class="note">البيانات محفوظة في هذا المتصفح فقط. انسخ النص للاحتفاظ به، أو الصق نصاً محفوظاً لاستعادته.</div>
+    <textarea id="bk"></textarea>
+    <div style="display:flex;gap:8px;margin-top:8px"><button class="btn" id="bkCopy">نسخ</button><button class="btn" id="bkLoad">استعادة من النص</button><button class="btn bad" id="bkReset">مسح الكل</button></div>
+    <div class="note" id="bkMsg" style="margin-top:6px"></div>
+  </div>
+  <div class="card closed"><h2>فحص الاستلام (21/04/2026، عدّاد 52,772 كم)</h2><div class="note" id="rep"></div></div>
+</section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>Math.round(n).toLocaleString('en-US'),KEY='fio_v3';
+const ITEMS=[
+['oil','زيت المحرك 5W-30',10000,12,1500,53000,'مستوى الزيت كان ناقصاً بالفحص'],
+['oilf','فلتر الزيت',10000,12,300,53000],
+['airf','فلتر الهواء',20000,24,350,53000],
+['plug','البواجي',20000,24,800,53000],
+['cable','كوابل البواجي',60000,0,1200,53000],
+['fbrake','تيل الفرامل الأمامي',40000,0,1500,53000,'منتهٍ وقت الفحص، والديسك مخروط'],
+['rbrake','تيل الفرامل الخلفي',60000,0,1500,null,'حالته «وسط» بالفحص'],
+['shock','المساعدات الأمامية',80000,0,5000,null,'الفحص: يجب تبديلها'],
+['pollen','فلتر المكيّف',15000,12,300,null],
+['gasf','فلتر الغاز LPG',15000,0,250,null],
+['fuelf','فلتر البنزين',30000,0,400,null],
+['coolant','مضاد التجمد',60000,36,500,null],
+['vbelt','سير الملحقات (V)',60000,0,1000,null,'الفحص: servis kontrol'],
+['timing','سير التوقيت',90000,60,4500,null,'الفحص: servis kontrol'],
+['tires','الإطارات (طقم 4)',50000,48,16000,null,'صناعة 2022 حسب الفحص'],
+['bat','البطارية',60000,48,3500,null]];
+const FIXED=[['ins','التأمين',30000],['mua','المعاينة (Muayene)',4000],['mtv','الضريبة (MTV)',10000],['road','المساعدة على الطريق (شهادة الفحص)',0]];
+const REPORT=['ABS: يوجد كود خطأ في فحص OBD','Airbag: يوجد كود خطأ (الأكياس نفسها سليمة)','الفرامل: تيل أمامي منتهٍ، ديسك أمامي مخروط، وفرامل اليد تحتاج ضبطاً','مقصات وروت وأكس وكاوتشوك: «deforme» (تآكل)','الناقل: يحتاج فحص سيرفس وكشف زيت','لا يوجد ستيبني، وفي شرخ بالستوب الأيسر، ولا توجد حماية سفلية للمحرك','نوع الوقود بالتقرير: بنزين 1368cc، يدوي. إذا ركّبت غاز فاختر LPG'];
+const def=()=>JSON.parse(JSON.stringify(SEED));
+const SEED={"ver":2,"custom":[],"odo":62385,"base":52772,"baseDate":"2026-04-21","fuel":"gas","prices":{"gas":53,"benzin":69.4,"diesel":90},"cons":9.13,"other":0.5,"work":30,"carVal":700000,"depr":8,"deprOn":true,"fines":3250,"items":{"oil":{"km":10000,"mon":12,"cost":1500,"lastKm":53000,"lastDate":"2026-04-21"},"oilf":{"km":10000,"mon":12,"cost":300,"lastKm":53000,"lastDate":"2026-04-21"},"airf":{"km":20000,"mon":24,"cost":350,"lastKm":53000,"lastDate":"2026-04-21"},"plug":{"km":20000,"mon":24,"cost":800,"lastKm":53000,"lastDate":"2026-04-21"},"cable":{"km":60000,"mon":0,"cost":1200,"lastKm":53000,"lastDate":"2026-04-21"},"fbrake":{"km":40000,"mon":0,"cost":1500,"lastKm":53000,"lastDate":"2026-04-21"},"rbrake":{"km":60000,"mon":0,"cost":1500,"lastKm":null,"lastDate":""},"shock":{"km":80000,"mon":0,"cost":5000,"lastKm":null,"lastDate":""},"pollen":{"km":15000,"mon":12,"cost":300,"lastKm":null,"lastDate":""},"gasf":{"km":15000,"mon":0,"cost":250,"lastKm":null,"lastDate":""},"fuelf":{"km":30000,"mon":0,"cost":400,"lastKm":null,"lastDate":""},"coolant":{"km":60000,"mon":36,"cost":500,"lastKm":null,"lastDate":""},"vbelt":{"km":60000,"mon":0,"cost":1000,"lastKm":null,"lastDate":""},"timing":{"km":90000,"mon":60,"cost":4500,"lastKm":null,"lastDate":""},"tires":{"km":50000,"mon":48,"cost":16000,"lastKm":61549,"lastDate":"2026-11-15"},"bat":{"km":60000,"mon":48,"cost":3500,"lastKm":null,"lastDate":""}},"fixed":{"ins":{"cost":30000,"date":"2026-04-21"},"mua":{"cost":4000,"date":"2026-09-23"},"mtv":{"cost":10000,"date":"2026-07-31"},"road":{"cost":0,"date":"2027-04-21"}},"hist":[{"id":"tires","d":"2026-11-13","km":61484,"cost":16000,"pk":null,"pd":"2022-06-01"}],"trips":[{"d":"2026-11-01","km":30,"cost":484,"l":3.201,"f":128},{"d":"2026-11-01","km":8,"cost":45,"l":0.8536,"f":34},{"d":"2026-11-01","km":8,"cost":45,"l":0.8536,"f":34},{"d":"2026-11-01","km":33,"cost":187,"l":3.5211,"f":141},{"d":"2026-11-02","km":9,"cost":365,"l":0.9603,"f":38},{"d":"2026-11-02","km":5,"cost":28,"l":0.5335,"f":21},{"d":"2026-11-05","km":87,"cost":906,"l":9.2829,"f":471},{"d":"2026-11-06","km":35,"cost":552,"l":3.7344999999999997,"f":190},{"d":"2026-11-06","km":29,"cost":197,"l":3.0943,"f":157},{"d":"2026-11-06","km":3,"cost":20,"l":0.3201,"f":16},{"d":"2026-11-07","km":30,"cost":518,"l":3.201,"f":163},{"d":"2026-11-07","km":35,"cost":238,"l":3.7344999999999997,"f":190},{"d":"2026-11-11","km":14,"cost":408,"l":1.4938,"f":75},{"d":"2026-11-12","km":49,"cost":643,"l":5.228300000000001,"f":261},{"d":"2026-11-13","km":3,"cost":334,"l":0.3201,"f":16},{"d":"2026-11-13","km":4,"cost":27,"l":0.4268,"f":21},{"d":"2026-11-13","km":4,"cost":26,"l":0.4268,"f":21},{"d":"2026-11-15","km":30,"cost":510,"l":3.201,"f":154},{"d":"2026-11-15","km":31,"cost":202,"l":3.3076999999999996,"f":159},{"d":"2026-11-18","km":22,"cost":458,"l":2.3474,"f":113},{"d":"2026-11-18","km":8,"cost":52,"l":0.8536,"f":41},{"d":"2026-11-18","km":27,"cost":172,"l":2.8808999999999996,"f":134},{"d":"2026-11-18","km":18,"cost":121,"l":1.9206,"f":96},{"d":"2026-11-18","km":41,"cost":276,"l":4.3747,"f":219},{"d":"2026-11-18","km":4,"cost":27,"l":0.4268,"f":21},{"d":"2026-11-19","km":44,"cost":610,"l":4.6948,"f":235},{"d":"2026-11-19","km":16,"cost":108,"l":1.7072,"f":85},{"d":"2026-11-19","km":54,"cost":363,"l":5.761799999999999,"f":288},{"d":"2026-11-21","km":34,"cost":536,"l":3.6277999999999997,"f":175},{"d":"2026-11-21","km":3.5,"cost":23,"l":0.37345,"f":18},{"d":"2026-11-21","km":32,"cost":209,"l":3.4144,"f":165},{"d":"2026-11-22","km":5,"cost":352,"l":0.4565000000000001,"f":32},{"d":"2026-11-22","km":6,"cost":46,"l":0.5478000000000001,"f":38},{"d":"2026-11-23","km":13,"cost":389,"l":1.1869,"f":57},{"d":"2026-11-23","km":5,"cost":29,"l":0.4565000000000001,"f":22},{"d":"2026-11-24","km":34,"cost":511,"l":3.1042,"f":150},{"d":"2026-11-25","km":10,"cost":372,"l":0.9130000000000001,"f":44},{"d":"2026-11-28","km":63,"cost":678,"l":5.751900000000001,"f":277},{"d":"2026-11-28","km":30,"cost":174,"l":2.7390000000000003,"f":132},{"d":"2026-11-28","km":12,"cost":69,"l":1.0956000000000001,"f":53},{"d":"2026-11-28","km":42,"cost":243,"l":3.8346000000000005,"f":185},{"d":"2026-11-29","km":2,"cost":325,"l":0.1826,"f":9},{"d":"2026-12-02","km":22,"cost":451,"l":2.0086,"f":106},{"d":"2026-12-02","km":24,"cost":149,"l":2.1912000000000003,"f":116}],"fills":[{"d":"2026-11-02","odo":61192,"l":24.01,"p":38.2,"cost":917.1,"full":true,"fuel":"gas"},{"d":"2026-11-07","odo":61352,"l":14.11,"p":48.2,"cost":680.1,"full":true,"fuel":"gas"},{"d":"2026-11-18","odo":61604,"l":19.33,"p":46.59,"cost":900.58,"full":true,"fuel":"gas"},{"d":"2026-11-21","odo":61783,"l":20.54,"p":48.2,"cost":990.03,"full":true,"fuel":"gas"},{"d":"2026-11-28","odo":62016,"l":17.63,"p":48.2,"cost":849.77,"full":true,"fuel":"gas"},{"d":"2026-12-01","odo":62254,"l":17.19,"p":53,"cost":911.07,"full":true,"fuel":"gas"},{"d":"2026-12-01","odo":62339,"l":8.65,"p":53,"cost":458.45,"full":true,"fuel":"gas"}],"consB":7.5};
+let S;try{const raw=localStorage.getItem(KEY);let st=raw?JSON.parse(raw):null;
+if(st&&(st.ver||0)<(SEED.ver||0)){try{localStorage.setItem(KEY+'_old',raw)}catch(e){}st=null}
+S=Object.assign(def(),st||SEED);S.ver=SEED.ver||0}catch(e){S=Object.assign(def(),SEED)}
+if(!Array.isArray(S.fills))S.fills=[];
+if(!Array.isArray(S.custom))S.custom=[];
+const allItems=()=>ITEMS.concat(S.custom.map(c=>[c.id,c.l,0,0,0,null]));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())};
+const consOf=f=>f==='benzin'?(S.consB||7.5):S.cons;
+const days=d=>Math.round((new Date(d)-new Date(today()))/864e5);
+const FUELS={gas:'غاز LPG',benzin:'بنزين',diesel:'مازوت'};
+
+/* tabs */
+const TABS=['الرحلة','التعبئة','الصيانة','السجل','الإعدادات'];
+$('tabs').innerHTML=TABS.map((t,i)=>`<button data-i="${i}">${t}</button>`).join('');
+function tab(i){TABS.forEach((_,k)=>{$('t'+k).classList.toggle('hide',k!==i);$('tabs').children[k].classList.toggle('on',k===i)});if(i===4)renderSet()}
+$('tabs').onclick=e=>{if(e.target.dataset.i)tab(+e.target.dataset.i)};
+
+/* costs */
+function perKmParts(){const p=S.prices[S.fuel]||0;const parts=[['الوقود',consOf(S.fuel)/100*p]];
+ allItems().forEach(([id,l])=>{const it=S.items[id];if(it&&it.km>0)parts.push([l,it.cost/it.km])});
+ parts.push(['مصاريف صيانة أخرى',S.other]);return parts}
+function fixedDay(){const y=['ins','mua','mtv'].reduce((s,k)=>s+(+S.fixed[k].cost||0),0)+S.fines*4+(S.deprOn?S.carVal*S.depr/100:0);return y/((S.work||26)*12)}
+function calc(){
+ const km=parseFloat($('km').value)||0,parts=perKmParts(),v=parts.reduce((s,p)=>s+p[1],0);
+ const had=S.trips.some(t=>t.d===today()),fx=km>0&&!had?fixedDay():0,fare=km>0?km*v+fx:0;
+ $('fare').textContent=fmt(fare);
+ $('fareS').textContent=km>0?(fx?'تشمل حصة اليوم من التأمين والضريبة والمخالفات والاستهلاك ('+fmt(fx)+' ₺)':'الحصة الثابتة احتُسبت اليوم'):'أدخل كيلومترات الرحلة';
+ $('perKm').innerHTML=parts.map(p=>`<div class="stat"><span>${p[0]}</span><span class="num">${p[1].toFixed(2)} ₺</span></div>`).join('')+`<div class="stat"><b>المجموع لكل كم</b><b class="num ok">${v.toFixed(2)} ₺</b></div><div class="stat"><span>الحصة الثابتة يومياً</span><span class="num">${fmt(fixedDay())} ₺</span></div>`;
+ return{km,v,fx,fare,l:km*consOf(S.fuel)/100,f:km*consOf(S.fuel)/100*(S.prices[S.fuel]||0)}}
+function fuelUI(){$('fuelSeg').innerHTML=Object.entries(FUELS).map(([k,l])=>`<button data-f="${k}" class="${S.fuel===k?'on':''}">${l}</button>`).join('');$('price').value=S.prices[S.fuel];$('fuelHint').textContent='يُحفظ لكل نوع وقود، حدّثه عند تغيّر السعر'}
+$('fuelSeg').onclick=e=>{if(e.target.dataset.f){S.fuel=e.target.dataset.f;save();fuelUI();calc()}};
+$('price').oninput=()=>{S.prices[S.fuel]=parseFloat($('price').value)||0;save();calc()};
+$('km').oninput=calc;
+$('saveTrip').onclick=()=>{const c=calc();if(c.km<=0)return;S.trips.push({d:today(),km:c.km,cost:Math.round(c.fare),l:c.l,f:Math.round(c.f),fu:S.fuel,p:S.prices[S.fuel]||0});S.odo=(+S.odo||0)+c.km;$('km').value='';save();renderAll()};
+
+/* reminders */
+const YR=['ins','mua','mtv'],addYear=s=>{const d=new Date(s);d.setFullYear(d.getFullYear()+1);return d.toISOString().slice(0,10)};
+function status(it,def){let km=null,dt=null;
+ if(it.lastKm!=null&&it.lastKm!==''&&it.km>0)km=it.km-(S.odo-it.lastKm);
+ if(it.lastDate&&it.mon>0){const d=new Date(it.lastDate);d.setMonth(d.getMonth()+it.mon);dt=Math.round((d-new Date(today()))/864e5)}
+ if(km==null&&dt==null)return{c:'mut',t:'غير مسجّل',p:0};
+ const kp=km==null?0:1-km/it.km,dp=dt==null?0:1-dt/(it.mon*30.4),p=Math.max(kp,dp);
+ const parts=[];if(km!=null)parts.push(km<0?'تجاوز '+fmt(-km)+' كم':'متبقي '+fmt(km)+' كم');if(dt!=null)parts.push(dt<0?'تأخر '+fmt(-dt)+' يوم':'بعد '+fmt(dt)+' يوم');
+ return{c:p>=1?'bad':p>.85?'warn':'ok',t:parts.join(' · '),p:Math.min(p,1)}}
+function renderRem(){
+ const rows=allItems().map(([id,l,,,,,flag])=>{const it=S.items[id],s=status(it);return{id,l,flag,s}}).sort((a,b)=>({bad:0,warn:1,ok:2,mut:3}[a.s.c]-{bad:0,warn:1,ok:2,mut:3}[b.s.c]));
+ $('remKm').innerHTML=rows.map(r=>`<div class="row"><div class="m">${r.l}<small class="${r.s.c}">${r.s.t}</small>${r.flag?`<small class="warn">ملاحظة الفحص: ${r.flag}</small>`:''}<div class="bar ${r.s.c}"><i style="width:${r.s.p*100}%"></i></div></div><div style="display:flex;flex-direction:column;gap:5px;align-items:stretch"><button class="btn" data-done="${r.id}">تم التبديل</button>${canUndo(r.id)?`<button class="btn warn" data-undo="${r.id}">تراجع</button>`:''}</div></div>`).join('');
+ $('remDate').innerHTML=FIXED.map(([k,l])=>{const f=S.fixed[k],yr=YR.includes(k),due=f.date?(yr?addYear(f.date):f.date):'',d=due?days(due):null,c=d==null?'mut':d<0?'bad':d<30?'warn':'ok';
+  return`<div class="row"><div class="m">${l}${yr?' <span class="mut" style="font-size:.74rem">(تاريخ آخر مرة)</span>':''}<small class="${c}">${d==null?(yr?'سجّل تاريخ آخر مرة':'حدد تاريخ الاستحقاق'):d<0?'انتهى منذ '+fmt(-d)+' يوم':'بعد '+fmt(d)+' يوم'}</small>${yr&&due?`<small class="mut">الاستحقاق القادم: <span class="num">${due}</span></small>`:''}</div><input type="date" data-fd="${k}" value="${f.date||''}"></div>`}).join('')}
+function lastHist(id){for(let i=S.hist.length-1;i>=0;i--)if(S.hist[i].id===id)return i;return -1}
+function canUndo(id){const i=lastHist(id);if(i<0)return false;const h=S.hist[i],it=S.items[id];return 'pk' in h&&it.lastKm===h.km&&it.lastDate===h.d}
+$('remKm').onclick=e=>{const id=e.target.dataset.done,un=e.target.dataset.undo;
+ if(id){const it=S.items[id];S.hist.push({id,d:today(),km:S.odo,cost:it.cost,pk:it.lastKm==null?null:it.lastKm,pd:it.lastDate||''});it.lastKm=S.odo;it.lastDate=today();save();renderAll();return}
+ if(un&&canUndo(un)){const i=lastHist(un),h=S.hist[i],it=S.items[un];it.lastKm=h.pk;it.lastDate=h.pd;S.hist.splice(i,1);save();renderAll()}};
+$('remDate').onchange=e=>{const k=e.target.dataset.fd;if(k){S.fixed[k].date=e.target.value;save();renderRem()}};
+$('odo').oninput=()=>{S.odo=parseFloat($('odo').value)||0;save();renderHead();renderRem()};
+
+/* log */
+const MN=['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'];
+const mLabel=m=>MN[+m.slice(5,7)-1]+' '+m.slice(0,4);
+let selM=today().slice(0,7),pendDel=null;
+const FK=['gas','benzin','diesel','none'],FN=Object.assign({none:'غير محدد'},FUELS),fk=x=>x.fu||'none';
+function months(){const s=new Set([today().slice(0,7)]);S.trips.forEach(x=>s.add(x.d.slice(0,7)));S.fills.forEach(x=>s.add(x.d.slice(0,7)));return[...s].sort()}
+function agg(m){const t=S.trips.filter(x=>x.d.startsWith(m)),f=S.fills.filter(x=>x.d.startsWith(m)),a={t,f,km:0,cost:0,l:0,n:t.length,days:new Set(),by:{},fl:0,fc:0,fby:{}};
+ t.forEach(x=>{a.km+=x.km;a.cost+=x.cost;a.l+=x.l||0;a.days.add(x.d);const k=fk(x),b=a.by[k]||(a.by[k]={km:0,n:0,l:0,f:0});b.km+=x.km;b.n++;b.l+=x.l||0;b.f+=x.f||0});
+ f.forEach(x=>{a.fl+=x.l;a.fc+=x.cost;const b=a.fby[x.fuel]||(a.fby[x.fuel]={n:0,l:0,c:0});b.n++;b.l+=x.l;b.c+=x.cost});return a}
+function avgFill(k){const f=S.fills.filter(x=>k==='none'||x.fuel===k);return f.length?f.reduce((s,x)=>s+x.l,0)/f.length:null}
+function setFu(x,fu){const old=x.f||0;if(!fu){delete x.fu;return}x.fu=fu;x.p=S.prices[fu]||0;x.l=x.km*consOf(fu)/100;x.f=Math.round(x.l*x.p);x.cost=Math.max(0,Math.round(x.cost-old+x.f))}
+function renderLog(){
+ const ms=months(),cur=today().slice(0,7);
+ if(selM!=='all'&&!ms.includes(selM))selM=cur;
+ $('mSel').innerHTML='<option value="all">كل الفترة</option>'+ms.slice().reverse().map(x=>`<option value="${x}">${mLabel(x)}${x===cur?' (الحالي)':''}</option>`).join('');
+ $('mSel').value=selM;
+ const m=selM==='all'?'':selM,a=agg(m),dom=+today().slice(8,10),isCur=m===cur,ks=FK.filter(k=>a.by[k]);
+ const row=(l,v,c)=>`<div class="stat"><span>${l}</span><b class="num ${c||''}">${v}</b></div>`,sec=t=>`<div class="sec">${t}</div>`;
+ let h=row('المسافة',fmt(a.km)+' كم')+row('الرحلات',a.n+' رحلة · '+a.days.size+' يوم')+row('إجمالي الأجور',fmt(a.cost)+' ₺')+row('متوسط التكلفة/كم',a.km?(a.cost/a.km).toFixed(2)+' ₺':'0')+row('متوسط كم باليوم',a.days.size?fmt(a.km/a.days.size)+' كم':'0');
+ if(ks.length){h+=sec('الرحلات حسب نوع الوقود');
+  ks.forEach(k=>{const b=a.by[k];h+=row(FN[k],`${fmt(b.km)} كم · ${b.n} رحلة · ${b.l.toFixed(1)} ل · ${fmt(b.f)} ₺`,k==='none'?'warn':'')});
+  if(a.by.none)h+='<div class="note">فيه رحلات بدون نوع وقود، حدّد نوعها من القائمة في «رحلات الشهر».</div>'}
+ h+=sec('التعبئات الفعلية');
+ h+=a.f.length?row('الإجمالي',`${a.f.length} · ${a.fl.toFixed(1)} ل · ${fmt(a.fc)} ₺`)+Object.keys(a.fby).map(k=>{const b=a.fby[k];return row(FN[k],`${b.n} · ${b.l.toFixed(1)} ل · ${fmt(b.c)} ₺`)}).join(''):'<div class="note">لا توجد تعبئات مسجّلة بهذه الفترة.</div>';
+ if(m&&a.l>0){const dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),fac=isCur?dim/Math.max(1,dom):1;
+  h+=sec(isCur?'المتوقع لنهاية الشهر':'احتياج الشهر من الوقود');
+  if(isCur)h+=row('المسافة المتوقعة',fmt(a.km*fac)+' كم');
+  let tf=0,any=false;
+  ks.forEach(k=>{const L=a.by[k].l*fac,av=avgFill(k);if(av){tf+=L/av;any=true}h+=row(FN[k],fmt(L)+' ل'+(av?' ≈ '+(L/av).toFixed(1)+' تعبئة':''))});
+  if(any)h+=row('عدد التعبئات المطلوب','≈ '+tf.toFixed(1),'ok');
+  h+='<div class="note">اللترات من الرحلات المسجّلة، وعدد التعبئات = اللترات ÷ متوسط حجم تعبئاتك السابقة لنفس الوقود.</div>'}
+ $('monthStats').innerHTML=h;
+ const gb=z=>`${fmt(z.by.gas?z.by.gas.km:0)} / ${fmt(z.by.benzin?z.by.benzin.km:0)}`+(z.by.none?`<small class="warn" style="display:block">+${fmt(z.by.none.km)} ؟</small>`:'');
+ const R=ms.map(x=>agg(x));
+ $('cmpBody').innerHTML=ms.map((x,i)=>({x,z:R[i],d:i&&R[i-1].km>0?(R[i].km/R[i-1].km-1)*100:null})).reverse().map(({x,z,d})=>`<tr data-m="${x}" class="${x===selM?'selr':''}"><td>${MN[+x.slice(5,7)-1]}<small class="mut" style="display:block">${x.slice(0,4)}${x===cur?' · جارٍ':''}</small></td><td class="num">${fmt(z.km)}${d!=null?`<small class="mut" style="display:block">${d>0?'+':''}${d.toFixed(0)}%</small>`:''}</td><td class="num">${z.n}</td><td class="num">${fmt(z.cost)}</td><td class="num">${gb(z)}</td><td class="num">${z.f.length} · ${fmt(z.fc)}</td></tr>`).join('');
+ const T=agg('');
+ $('cmpFoot').innerHTML=`<tr><td><b>المجموع</b></td><td class="num"><b>${fmt(T.km)}</b></td><td class="num">${T.n}</td><td class="num">${fmt(T.cost)}</td><td class="num">${gb(T)}</td><td class="num">${T.f.length} · ${fmt(T.fc)}</td></tr>`;
+ const tl=S.trips.map((x,i)=>[x,i]).filter(p=>p[0].d.startsWith(m)).sort((p,q)=>q[0].d.localeCompare(p[0].d)||q[1]-p[1]);
+ $('tripsInfo').textContent=tl.length?`${tl.length} رحلة · ${fmt(a.km)} كم (كل الرحلات محفوظة، بدون حدّ)`:'';
+ $('bulk').innerHTML=a.by.none?'<button class="btn" data-bulk="gas">كل غير المحدد ← غاز</button><button class="btn" data-bulk="benzin">كل غير المحدد ← بنزين</button>':'';
+ $('trips').innerHTML=tl.map(([x,i])=>`<tr><td class="num">${m?x.d.slice(5):x.d.slice(2)}</td><td class="num">${fmt(x.km)} كم</td><td class="num">${fmt(x.cost)} ₺</td><td><select data-tf="${i}" style="width:auto;padding:4px 6px;font-size:.78rem;direction:rtl">${['','gas','benzin'].concat(x.fu==='diesel'?['diesel']:[]).map(k=>`<option value="${k}"${(x.fu||'')===k?' selected':''}>${k?FUELS[k]:'غير محدد'}</option>`).join('')}</select></td><td><button class="btn mini" data-td="${i}">${pendDel===i?'تأكيد؟':'حذف'}</button></td></tr>`).join('')||'<tr><td class="mut">لا توجد رحلات بهذه الفترة.</td></tr>';
+ const name=Object.fromEntries(allItems().map(i=>[i[0],i[1]]));
+ $('hist').innerHTML=S.hist.length?S.hist.slice().reverse().map(h=>{const i=S.hist.indexOf(h);return`<tr><td>${name[h.id]}</td><td class="num">${h.d}</td><td class="num">${fmt(h.km)}</td><td><button class="btn" data-hd="${i}">حذف</button></td></tr>`}).join(''):'<tr><td colspan="4" class="mut">لا يوجد سجل بعد. اضغط «تم التبديل» في تبويب الصيانة.</td></tr>';
+ $('histSum').textContent=S.hist.length?'مجموع المصروف على الصيانة المسجّلة: '+fmt(S.hist.reduce((s,h)=>s+h.cost,0))+' ₺':'';
+}
+function stepM(d){const ms=months();if(selM==='all')selM=ms[ms.length-1];else{const i=ms.indexOf(selM)+d;if(i>=0&&i<ms.length)selM=ms[i]}renderLog()}
+$('mSel').onchange=()=>{selM=$('mSel').value;renderLog()};
+$('mPrev').onclick=()=>stepM(-1);$('mNext').onclick=()=>stepM(1);
+$('cmpBody').onclick=e=>{const r=e.target.closest('tr');if(r&&r.dataset.m){selM=r.dataset.m;renderLog()}};
+$('hist').onclick=e=>{const i=e.target.dataset.hd;if(i==null)return;S.hist.splice(+i,1);save();renderAll()};
+$('trips').onclick=e=>{const i=e.target.dataset.td;if(i==null)return;const n=+i;
+ if(pendDel!==n){pendDel=n;renderLog();setTimeout(()=>{if(pendDel===n){pendDel=null;renderLog()}},3000);return}
+ const x=S.trips[n];pendDel=null;S.odo=Math.max(0,S.odo-x.km);S.trips.splice(n,1);save();renderAll()};
+$('trips').onchange=e=>{const i=e.target.dataset.tf;if(i==null)return;setFu(S.trips[+i],e.target.value);save();renderAll()};
+$('bulk').onclick=e=>{const f=e.target.dataset.bulk;if(!f)return;const m=selM==='all'?'':selM;S.trips.forEach(x=>{if(x.d.startsWith(m)&&!x.fu)setFu(x,f)});save();renderAll()};
+
+/* settings */
+const GEN=[['cons','استهلاك الغاز (ل/100كم)',.01],['consB','استهلاك البنزين (ل/100كم)',.01],['other','مصاريف صيانة أخرى (₺/كم)',.1],['work','أيام العمل بالشهر',1],['carVal','قيمة السيارة (₺)',1000],['depr','انخفاض القيمة سنوياً (%)',.5],['fines','المخالفات كل 3 أشهر (₺)',50],['base','عدّاد يوم الاستلام (كم)',1]];
+function renderSet(){
+ $('gen').innerHTML=GEN.map(([k,l,s])=>`<div class="row"><div class="m">${l}</div><input type="number" step="${s}" data-g="${k}" value="${S[k]??(k==='consB'?7.5:'')}"></div>`).join('')+`<div class="row"><div class="m">احتساب انخفاض القيمة بالأجرة</div><input type="checkbox" id="deprOn" style="width:20px;height:20px" ${S.deprOn?'checked':''}></div>`+FIXED.slice(0,3).map(([k,l])=>`<div class="row"><div class="m">${l} (₺ سنوياً)</div><input type="number" data-fc="${k}" value="${S.fixed[k].cost}"></div>`).join('');
+ $('itemSet').innerHTML=`<table><thead><tr><th>البند</th><th>₺</th><th>كم</th><th>شهر</th></tr></thead><tbody>${allItems().map(([id,l])=>{const it=S.items[id];const cu=S.custom.some(c=>c.id===id);return`<tr><td>${l}${cu?` <button class="btn mini" data-cdel="${id}">حذف</button>`:''}</td>${['cost','km','mon'].map(f=>`<td><input type="number" style="width:100%;max-width:64px;min-width:0;padding:5px" data-i="${id}" data-f="${f}" value="${it[f]}"></td>`).join('')}</tr>`}).join('')}</tbody></table>`;
+ $('rep').innerHTML=REPORT.map(r=>'• '+r).join('<br>');
+ $('bk').value=JSON.stringify(S)}
+$('t4').oninput=e=>{const t=e.target;let ch=true;
+ if(t.dataset.g)S[t.dataset.g]=parseFloat(t.value)||0;
+ else if(t.dataset.fc)S.fixed[t.dataset.fc].cost=parseFloat(t.value)||0;
+ else if(t.dataset.i)S.items[t.dataset.i][t.dataset.f]=parseFloat(t.value)||0;
+ else if(t.id==='deprOn')S.deprOn=t.checked;else ch=false;
+ if(ch){save();$('bk').value=JSON.stringify(S);calc();renderRem();renderHead()}};
+$('ciAdd').onclick=()=>{const n=$('ciName').value.trim(),m=$('ciMsg');if(!n){m.textContent='اكتب اسم البند.';return}
+ const cost=parseFloat($('ciCost').value)||0,km=parseFloat($('ciKm').value)||0,mon=parseFloat($('ciMon').value)||0;
+ const id='c'+Date.now();S.custom.push({id,l:n});S.items[id]={km,mon,cost,lastKm:null,lastDate:''};
+ ['ciName','ciCost','ciKm','ciMon'].forEach(i=>$(i).value='');m.textContent='تمت إضافة «'+n+'». اضغط «تم التبديل» في تبويب الصيانة لتسجيل آخر مرة.';
+ save();renderSet();renderRem();renderLog();calc()};
+let cdArm=null;$('itemSet').addEventListener('click',e=>{const id=e.target.dataset.cdel;if(!id)return;
+ if(cdArm!==id){cdArm=id;e.target.textContent='تأكيد؟';setTimeout(()=>{cdArm=null;if(e.target.isConnected)e.target.textContent='حذف'},4000);return}
+ cdArm=null;S.custom=S.custom.filter(c=>c.id!==id);delete S.items[id];S.hist=S.hist.filter(h=>h.id!==id);save();renderSet();renderAll()});
+$('bkCopy').onclick=()=>{$('bk').select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}$('bkMsg').textContent=ok?'تم النسخ.':'حدّد النص وانسخه يدوياً.'};
+$('bkLoad').onclick=()=>{try{const o=JSON.parse($('bk').value);if(typeof o.odo!=='number')throw 0;S=Object.assign(def(),o);if(!Array.isArray(S.custom))S.custom=[];save();fuelUI();renderAll();renderSet();$('bkMsg').textContent='تمت الاستعادة.'}catch(e){$('bkMsg').textContent='النص غير صالح، لم يتغيّر شيء.'}};
+let armed=0;$('bkReset').onclick=function(){if(!armed){armed=1;this.textContent='اضغط مرة أخرى للتأكيد';setTimeout(()=>{armed=0;this.textContent='مسح الكل'},4000);return}armed=0;this.textContent='مسح الكل';S=def();save();fuelUI();renderAll();renderSet();$('bkMsg').textContent='تمت إعادة الإعدادات الافتراضية.'};
+
+function renderHead(){$('odoBig').textContent=fmt(S.odo);const since=S.odo-S.base,d=Math.max(1,-days(S.baseDate));$('fSince').textContent=fmt(since);$('fAvg').textContent=(since/d).toFixed(0)}
+function renderAll(){$('odo').value=S.odo;renderHead();renderRem();renderLog();renderFuel();calc()}
+document.querySelectorAll('.card>h2').forEach(h=>{if(!h.parentElement.dataset.open)h.parentElement.classList.add('closed');h.setAttribute('role','button');h.tabIndex=0;h.onclick=()=>h.parentElement.classList.toggle('closed');h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();h.click()}}});
+
+/* fuel fills */
+let fillFuel=S.fuel,ed=['p'],odoTouched=false;
+const fv=id=>parseFloat($(id).value)||0,r2=n=>Math.round(n*100)/100;
+function computeFills(list){
+ const L=list.map((f,i)=>Object.assign({},f,{i})).sort((a,b)=>a.odo-b.odo||(a.d<b.d?-1:a.d>b.d?1:0)),out=[],iv=[],st={};
+ L.forEach(f=>{const s=st[f.fuel]||(st[f.fuel]={full:null,l:0,c:0,prev:null}),o=Object.assign({},f);
+  o.gap=s.prev?f.odo-s.prev.odo:null;o.prevP=s.prev?s.prev.p:null;
+  if(s.full){s.l+=f.l;s.c+=f.cost}
+  if(f.full){
+   if(s.full&&f.odo>s.full.odo){o.km=f.odo-s.full.odo;o.cons=s.l/o.km*100;o.cpk=s.c/o.km;iv.push({fuel:f.fuel,l:s.l,c:s.c,km:o.km})}
+   s.full=f;s.l=0;s.c=0}
+  s.prev=f;out.push(o)});
+ return{list:out,iv}}
+function fillVals(){return{d:$('fDate').value||today(),odo:fv('fOdo'),l:fv('fL'),p:fv('fP'),cost:fv('fC'),full:$('fFull').checked,fuel:fillFuel}}
+function measured(fuel){const iv=computeFills(S.fills).iv.filter(x=>x.fuel===fuel),k=iv.reduce((s,x)=>s+x.km,0);return k>0?iv.reduce((s,x)=>s+x.l,0)/k*100:null}
+function markAuto(){const third=ed.length===2?['l','p','c'].find(k=>!ed.includes(k)):null;
+ [['l','mL'],['p','mP'],['c','mC']].forEach(([k,id])=>$(id).textContent=third===k?'محسوب تلقائياً':'')}
+function fillCompute(){
+ const third=ed.length===2?['l','p','c'].find(k=>!ed.includes(k)):null,l=fv('fL'),p=fv('fP'),c=fv('fC');
+ if(third==='c')$('fC').value=l>0&&p>0?r2(l*p):'';
+ else if(third==='l')$('fL').value=c>0&&p>0?r2(c/p):'';
+ else if(third==='p')$('fP').value=l>0&&c>0?r2(c/l):'';
+ markAuto();renderFillPrev()}
+[['L','l'],['P','p'],['C','c']].forEach(([id,k])=>{$('f'+id).oninput=()=>{ed=ed.filter(x=>x!==k).concat(k).slice(-2);fillCompute()}});
+['fDate','fFull'].forEach(id=>$(id).onchange=renderFillPrev);
+$('fOdo').oninput=()=>{odoTouched=true;renderFillPrev()};
+function renderFillPrev(){
+ const v=fillVals(),box=$('fillPrev'),row=(a,b,c)=>`<div class="stat"><span>${a}</span><b class="num ${c||''}">${b}</b></div>`;
+ if(!(v.l>0&&v.cost>0)){box.innerHTML='<div class="note" style="padding:6px 0">أدخل حقلين من اللترات والسعر والمبلغ لتظهر الحسابات.</div>';return}
+ const o=computeFills(S.fills.concat(Object.assign({},v,{tmp:1}))).list.find(x=>x.tmp),h=[];
+ if(!(v.odo>0))h.push(row('تنبيه','أدخل قراءة العدّاد','warn'));
+ else if(S.fills.some(x=>x.odo>v.odo))h.push(row('تنبيه','العدّاد أقل من تعبئة سابقة، تأكد من القراءة','warn'));
+ if(o.gap!=null)h.push(row('المسافة منذ آخر تعبئة ('+FUELS[v.fuel]+')',fmt(o.gap)+' كم'));
+ if(o.cons!=null){const d=(o.cons/consOf(v.fuel)-1)*100;
+  h.push(row('الاستهلاك الفعلي',o.cons.toFixed(2)+' ل/100كم'));
+  h.push(row('مقارنة بالمعتمد ('+consOf(v.fuel)+')',(d>0?'+':'')+d.toFixed(0)+'%',d>10?'bad':d<-5?'ok':''));
+  h.push(row('تكلفة الكم (وقود فقط)',o.cpk.toFixed(2)+' ₺'))}
+ else h.push(row('الاستهلاك',v.full?'نقطة البداية، يظهر من التعبئة الكاملة التالية':'تعبئة جزئية، تُحسب مع التالية الكاملة','mut'));
+ if(o.prevP>0){const d=(v.cost/v.l/o.prevP-1)*100;h.push(row('تغيّر السعر عن آخر تعبئة',(d>0?'+':'')+d.toFixed(1)+'%',d>0?'warn':'ok'))}
+ const ref=measured(v.fuel)||consOf(v.fuel);if(ref>0)h.push(row('المدى التقريبي بهذه الكمية',fmt(v.l/ref*100)+' كم'));
+ box.innerHTML=h.join('')}
+$('fillSeg').onclick=e=>{const f=e.target.dataset.ff;if(!f)return;fillFuel=f;$('fP').value=S.prices[f]||'';
+ const l=fv('fL'),c=fv('fC');ed=l>0?['l','p']:c>0?['c','p']:['p'];fillSeg();fillCompute()};
+function fillSeg(){$('fillSeg').innerHTML=Object.entries(FUELS).map(([k,l])=>`<button data-ff="${k}" class="${fillFuel===k?'on':''}">${l}</button>`).join('')}
+$('saveFill').onclick=()=>{const v=fillVals(),msg=$('fillMsg');
+ if(!(v.l>0&&v.cost>0&&v.odo>0)){msg.textContent='أكمل قراءة العدّاد واللترات والمبلغ أولاً.';msg.className='note bad';return}
+ const p=v.p>0?v.p:v.cost/v.l;
+ S.fills.push({d:v.d,odo:v.odo,l:r2(v.l),p:r2(p),cost:r2(v.cost),full:v.full,fuel:v.fuel});
+ S.prices[v.fuel]=r2(p);if(v.odo>S.odo)S.odo=v.odo;
+ $('fL').value='';$('fC').value='';$('fP').value=S.prices[fillFuel]||'';ed=['p'];odoTouched=false;
+ save();fuelUI();markAuto();renderAll();msg.textContent='تم حفظ التعبئة.';msg.className='note ok'};
+function renderFuel(){
+ if(!odoTouched)$('fOdo').value=S.odo||'';
+ if(!$('fDate').value)$('fDate').value=today();
+ fillSeg();renderFillPrev();
+ const res=computeFills(S.fills),m=today().slice(0,7),fm=S.fills.filter(x=>x.d.startsWith(m)),sumC=a=>a.reduce((s,x)=>s+x.cost,0),sumL=a=>a.reduce((s,x)=>s+x.l,0);
+ let h='';
+ if(!S.fills.length)h='<div class="note">لا توجد تعبئات بعد. سجّل أول تعبئة وستظهر الإحصائيات هنا.</div>';
+ else{
+  h+=`<div class="stat"><span>هذا الشهر</span><b class="num">${fm.length} · ${sumL(fm).toFixed(1)} ل · ${fmt(sumC(fm))} ₺</b></div><div class="stat"><span>الإجمالي</span><b class="num">${S.fills.length} · ${sumL(S.fills).toFixed(1)} ل · ${fmt(sumC(S.fills))} ₺</b></div>`;
+  Object.keys(FUELS).forEach(k=>{const fs=res.list.filter(x=>x.fuel===k);if(!fs.length)return;
+   const iv=res.iv.filter(x=>x.fuel===k),km=iv.reduce((s,x)=>s+x.km,0),il=iv.reduce((s,x)=>s+x.l,0),ic=iv.reduce((s,x)=>s+x.c,0),
+    last=fs.filter(x=>x.cons!=null).pop(),avgP=sumC(fs)/sumL(fs);
+   h+=`<div style="margin-top:12px;font-weight:600">${FUELS[k]}</div>`+
+    `<div class="stat"><span>متوسط الاستهلاك</span><b class="num ok">${km>0?(il/km*100).toFixed(2)+' ل/100كم':'يحتاج تعبئتين كاملتين'}</b></div>`+
+    (last?`<div class="stat"><span>آخر استهلاك</span><b class="num">${last.cons.toFixed(2)} ل/100كم</b></div>`:'')+
+    (km>0?`<div class="stat"><span>تكلفة الكم الفعلية (وقود)</span><b class="num">${(ic/km).toFixed(2)} ₺</b></div><div class="stat"><span>المسافة المحسوبة</span><b class="num">${fmt(km)} كم</b></div>`:'')+
+    `<div class="stat"><span>متوسط سعر اللتر</span><b class="num">${avgP.toFixed(2)} ₺</b></div>`+
+    (k===S.fuel&&km>0?`<div class="row"><div class="m"><small>المعتمد حالياً في حساب الأجرة: <span class="num">${consOf(k)}</span> ل/100كم</small></div><button class="btn" data-af="${k}" data-apply="${r2(il/km*100)}">اعتمد المتوسط</button></div>`:'')});
+ }
+ $('fuelStats').innerHTML=h;
+ $('fuelHist').innerHTML=res.list.slice().reverse().map(o=>`<tr><td class="num">${o.d.slice(2)}<small class="mut" style="display:block">${FUELS[o.fuel]}${o.full?'':' · جزئية'}</small></td><td class="num">${fmt(o.odo)}</td><td class="num">${o.l.toFixed(1)}</td><td class="num">${fmt(o.cost)}</td><td class="num">${o.cons!=null?o.cons.toFixed(1):'–'}</td><td><button class="btn mini" data-fd="${o.i}">حذف</button></td></tr>`).join('')||'<tr><td colspan="6" class="mut">لا توجد تعبئات.</td></tr>'}
+$('fuelStats').onclick=e=>{const a=e.target.dataset.apply;if(!a)return;if(e.target.dataset.af==='benzin')S.consB=+a;else S.cons=+a;save();$('fuelMsg').textContent='تم اعتماد '+a+' ل/100كم في حساب الأجرة.';$('fuelMsg').className='note ok';renderAll()};
+$('fuelHist').onclick=e=>{const i=e.target.dataset.fd;if(i==null)return;S.fills.splice(+i,1);save();renderAll()};
+fillFuel=S.fuel;$('fP').value=S.prices[fillFuel]||'';fuelUI();renderAll();tab(0);
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
